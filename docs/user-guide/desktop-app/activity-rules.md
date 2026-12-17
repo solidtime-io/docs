@@ -4,7 +4,7 @@ sidebar_position: 1
 
 # Rule-based suggestions
 
-The solidtime desktop app can **suggest time entries** based on rules you define. A rule matches your recorded activity, for example time spent in Figma, and the calendar then shows a suggested time entry that you can accept or dismiss.
+The solidtime desktop app can **suggest time entries** based on rules you define. A rule matches your recorded activity, for example time spent in Figma, and the calendar and the time view then show a suggested time entry that you can accept or dismiss.
 
 Activity rules need **window activity tracking**, which you can turn on under **Settings › Tracking**.
 
@@ -61,6 +61,24 @@ Suggestions never overlap time you've already tracked. If the activity is still 
 :::tip Suggestions are always up to date
 Suggestions are calculated from your activity whenever the calendar shows them, not stored. When you change a rule, its suggestions for past days change too.
 :::
+
+## Suggestions in the time view
+
+In the time view, each day with suggestions shows a **suggested entries** row under its date, with how many there are and their total time.
+
+<img class="theme-image-light" src="/img/activity-rules/activity-rules-time-view-light.png" width="896" alt="The time view with a row saying 2 suggested entries, 2:35 under Wednesday, above the day's tracked time entry" />
+<img class="theme-image-dark" src="/img/activity-rules/activity-rules-time-view-dark.png" width="896" alt="The time view with a row saying 2 suggested entries, 2:35 under Wednesday, above the day's tracked time entry" />
+
+Click the row to review that day's suggestions. They are listed next to the day in the calendar, together with the activity they are based on. Click a suggestion in the list or in the calendar to select it:
+
+- Edit its description, project, tags or billable status right in the list.
+- Click **Add** to add it as a time entry with your changes, or **Dismiss** to dismiss it.
+- Click **Add all** to add all of the day's suggestions at once.
+
+<img class="theme-image-light" src="/img/activity-rules/activity-rules-time-view-review-light.png" width="896" alt="The suggestions of a day: a list with the selected suggestion Homepage design for Website Redesign and its Dismiss and Add buttons, next to the day in the calendar with the suggestion and its Figma activity" />
+<img class="theme-image-dark" src="/img/activity-rules/activity-rules-time-view-review-dark.png" width="896" alt="The suggestions of a day: a list with the selected suggestion Homepage design for Website Redesign and its Dismiss and Add buttons, next to the day in the calendar with the suggestion and its Figma activity" />
+
+The time view shows suggestions for the last 7 days. For older days, use the calendar.
 
 ## Several rules
 
